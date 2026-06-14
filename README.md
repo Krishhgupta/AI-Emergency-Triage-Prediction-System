@@ -218,4 +218,3 @@ This project is for educational and competition purposes. Dataset usage is subje
 
 ---
 
-<p align="center">Made by Kushagra Srivastava</p
